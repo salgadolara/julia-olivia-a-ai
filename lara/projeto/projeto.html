@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Açaí 4 Estações</title>
+
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background-color: #f5f5f5;
+        }
+
+        /* MENU */
+
+        nav{
+            background: purple;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+        }
+
+        nav h1{
+            color: white;
+            font-size: 30px;
+        }
+
+        nav ul{
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        }
+
+        nav a{
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover{
+            color: #ffd700;
+        }
+
+        /* BANNER */
+
+        .banner{
+            background-image: url('https://images.unsplash.com/photo-1623065422902-30a2d299bbe4?q=80&w=1200&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            height: 500px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+
+            color: white;
+        }
+
+        .banner-content{
+            background: rgba(0,0,0,0.5);
+            padding: 30px;
+            border-radius: 15px;
+        }
+
+        .banner h2{
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
+
+        .banner p{
+            font-size: 22px;
+            margin-bottom: 20px;
+        }
+
+        .btn{
+            background: #ffd700;
+            color: black;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 10px;
+            font-size: 18px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover{
+            background: white;
+        }
+
+        /* SEÇÕES */
+
+        .section{
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .section h2{
+            font-size: 38px;
+            color: purple;
+            margin-bottom: 30px;
+        }
+
+        /* CARDS */
+
+        .cards{
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .card{
+            background: white;
+            width: 260px;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+
+        .card:hover{
+            transform: scale(1.05);
+        }
+
+        .card img{
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .card h3{
+            margin-top: 15px;
+            color: purple;
+        }
+
+        .card p{
+            margin: 10px 0;
+        }
+
+        .preco{
+            display: block;
+            font-size: 22px;
+            color: green;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        /* SOBRE */
+
+        .sobre{
+            background: #ececec;
+        }
+
+        /* CONTATO */
+
+        .contato p{
+            margin: 10px 0;
+            font-size: 18px;
+        }
+
+        /* RODAPÉ */
+
+        footer{
+            background: purple;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- MENU -->
+
+    <nav>
+
+        <h1>Açaí 4 Estações</h1>
+
+        <ul>
+            <li><a href="#cardapio">Cardápio</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- BANNER -->
+
+    <section class="banner">
+
+        <div class="banner-content">
+
+            <h2>O Melhor Açaí da Cidade!</h2>
+
+            <p>
+                Sabor, qualidade e refrescância
+                em cada colherada.
+            </p>
+
+            <button class="btn">Peça Agora</button>
+
+        </div>
+
+    </section>
+
+    <!-- CARDÁPIO -->
+
+    <section id="cardapio" class="section">
+
+        <h2>Nosso Cardápio</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <img src="img/Capturar.PNG"" alt="Açaí Tradicional">
+
+                <h3>Açaí Tradicional</h3>
+
+                <p>
+                    Banana, granola e leite condensado.
+                </p>
+
+                <span class="preco">R$ 18,00</span>
+
+                <button class="btn">Comprar</button>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://i.imgur.com/n9z3sLg.jpg" alt="Açaí Morango">
+
+                <h3>Açaí com Morango</h3>
+
+                <p>
+                    Morango fresco e leite em pó.
+                </p>
+
+                <span class="preco">R$ 22,00</span>
+
+                <button class="btn">Comprar</button>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://i.imgur.com/F6vQx4p.jpg" alt="Açaí Supremo">
+
+                <h3>Açaí Supremo</h3>
+
+                <p>
+                    Nutella, paçoca, banana e morango.
+                </p>
+
+                <span class="preco">R$ 30,00</span>
+
+                <button class="btn">Comprar</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SOBRE -->
+
+    <section id="sobre" class="section sobre">
+
+        <h2>Sobre Nós</h2>
+
+        <p>
+            O Açaí 4 Estações oferece produtos
+            preparados com ingredientes frescos,
+            trazendo qualidade e muito sabor
+            para nossos clientes.
+        </p>
+
+    </section>
+
+    <!-- CONTATO -->
+
+    <section id="contato" class="section contato">
+
+        <h2>Contato</h2>
+
+        <p>📍 Rua Exemplo, 123</p>
+        <p>📞 (11) 99999-9999</p>
+        <p>📧 contato@acai4estacoes.com</p>
+        <p>📸 Instagram: @acai4estacoes</p>
+
+    </section>
+
+    <!-- RODAPÉ -->
+
+    <footer>
+
+        <p>
+            © 2026 Açaí 4 Estações - Todos os direitos reservados
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
